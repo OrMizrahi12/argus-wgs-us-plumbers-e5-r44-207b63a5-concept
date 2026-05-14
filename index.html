@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="description" content="Unofficial demo concept for Easy Flow Plumbing showing a clearer call-first plumbing contact page for Milwaukee, Wisconsin.">
+  <title>Easy Flow Plumbing | Plumbing in Milwaukee, Wisconsin — Demo concept</title>
+  <meta name="argus-demo-marker" content="ARGUS-WGS-US-PLUMBERS-E5-44-207b63a5af">
+  <style>
+    :root {
+      --ink:#0f1b2d; --navy:#0b1730; --navy-2:#10284a; --panel:#ffffff; --mist:#f4fbff; --mist-2:#e8f3fa;
+      --line:rgba(12,29,50,.11); --muted:#5a6b7c; --water:#1eb6d4; --water-2:#71d8ef; --action:#ff922b;
+      --action-ink:#2d1600; --trust:#1f7a8c; --trust-bg:#e8fbff; --warn:#fff1d9; --shadow:0 26px 70px rgba(8,20,38,.16);
+      --soft:0 12px 30px rgba(8,20,38,.08); --radius-xl:34px; --radius-lg:24px; --radius-md:18px; --max:1180px;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; background:var(--mist); }
+    body {
+      margin:0; font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color:var(--ink); line-height:1.65; overflow-x:hidden;
+      background:
+        radial-gradient(circle at 10% 8%, rgba(30,182,212,.18), transparent 24rem),
+        radial-gradient(circle at 88% 4%, rgba(255,146,43,.12), transparent 20rem),
+        linear-gradient(180deg, #f7fbff 0%, #eef7fb 42%, #ffffff 100%);
+    }
+    a { color:inherit; text-decoration:none; }
+    .top-banner { background:#0a1326; color:#dce6f0; border-bottom:1px solid rgba(255,255,255,.08); }
+    .top-banner .inner { max-width:var(--max); margin:auto; padding:10px 18px; text-align:center; font-size:14px; display:flex; justify-content:center; gap:10px; align-items:center; }
+    .dot { width:8px; height:8px; border-radius:999px; background:var(--action); box-shadow:0 0 18px rgba(255,146,43,.6); flex:0 0 auto; }
+    .nav-wrap { position:sticky; top:0; z-index:20; backdrop-filter:blur(16px) saturate(160%); background:rgba(247,251,255,.84); border-bottom:1px solid rgba(15,40,68,.08); }
+    nav { max-width:var(--max); margin:auto; padding:14px 20px; display:flex; align-items:center; justify-content:space-between; gap:20px; }
+    .brand { display:flex; gap:12px; align-items:center; }
+    .brand-mark { width:48px; height:48px; border-radius:16px; display:grid; place-items:center; color:#081223; background:conic-gradient(from 220deg, var(--water), var(--water-2), var(--action), var(--water)); box-shadow:0 14px 32px rgba(30,182,212,.24); font-weight:900; }
+    .brand-copy strong { display:block; font-size:17px; }
+    .brand-copy small { display:block; color:var(--muted); margin-top:-2px; }
+    .nav-links { display:flex; gap:22px; align-items:center; color:#46586b; font-weight:700; font-size:15px; }
+    .nav-actions { display:flex; gap:10px; align-items:center; }
+    .mini-btn { padding:11px 16px; border-radius:999px; border:1px solid var(--line); background:rgba(255,255,255,.88); font-weight:800; }
+    .mini-btn.primary { background:#0a1326; color:#fff; box-shadow:0 14px 30px rgba(10,19,38,.14); }
+    .hero { max-width:var(--max); margin:34px auto 0; padding:0 20px 48px; }
+    .hero-card { position:relative; overflow:hidden; border-radius:40px; background:linear-gradient(140deg, #081427 0%, #103159 56%, #081223 100%); color:#fff; box-shadow:var(--shadow); padding:38px; }
+    .hero-card:before { content:''; position:absolute; inset:-20% auto auto -12%; width:58%; height:110%; transform:rotate(-18deg); background:linear-gradient(90deg, transparent, rgba(255,255,255,.08), rgba(30,182,212,.16), transparent); }
+    .hero-grid { position:relative; z-index:1; display:grid; grid-template-columns:1.06fr .94fr; gap:32px; align-items:stretch; }
+    .hero-copy { padding:12px 4px 10px; display:flex; flex-direction:column; justify-content:center; min-height:560px; }
+    .eyebrow { display:flex; align-items:center; gap:10px; color:#91f0ff; font-weight:900; font-size:15px; letter-spacing:.02em; margin-bottom:16px; }
+    .eyebrow:before { content:''; width:40px; height:2px; border-radius:999px; background:linear-gradient(90deg, var(--water), var(--action)); }
+    h1 { margin:0; font-size:clamp(44px, 6.5vw, 82px); line-height:.98; letter-spacing:-.05em; font-weight:950; text-wrap:balance; max-width:680px; }
+    .hero-sub { font-size:clamp(18px, 2vw, 23px); line-height:1.75; color:#dbe9f6; margin:22px 0 24px; max-width:690px; }
+    .hero-sub strong { color:#fff; }
+    .hero-actions { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:18px; }
+    .btn { min-height:54px; padding:15px 22px; border-radius:999px; display:inline-flex; align-items:center; justify-content:center; gap:10px; font-weight:900; border:1px solid transparent; transition:transform .18s ease, box-shadow .18s ease; }
+    .btn:hover { transform:translateY(-2px); }
+    .btn svg, .mini-btn svg, .chip svg, .fact-icon svg, .meta-row svg { width:18px; height:18px; }
+    .btn-primary { background:linear-gradient(135deg, var(--action), #ffb562); color:var(--action-ink); box-shadow:0 18px 36px rgba(255,146,43,.28); }
+    .btn-secondary { background:#fff; color:#0f2342; box-shadow:0 14px 28px rgba(255,255,255,.12); }
+    .btn-ghost { background:rgba(255,255,255,.06); border-color:rgba(255,255,255,.18); color:#ecf7ff; }
+    .hero-micro { color:#bdd0df; font-size:14px; display:grid; gap:7px; max-width:700px; }
+    .hero-micro span { display:flex; gap:8px; align-items:flex-start; }
+    .hero-micro i { color:#ffd27f; font-style:normal; }
+    .hero-side { display:grid; place-items:center; min-height:560px; }
+    .console { width:100%; min-height:540px; border-radius:32px; padding:22px; background:linear-gradient(180deg, rgba(255,255,255,.15), rgba(255,255,255,.08)); border:1px solid rgba(255,255,255,.22); box-shadow:inset 0 1px 0 rgba(255,255,255,.15), 0 24px 60px rgba(0,0,0,.22); transform:rotateY(-5deg) rotateX(2deg); }
+    .console-head { display:flex; justify-content:space-between; gap:12px; align-items:center; margin-bottom:16px; }
+    .status { display:flex; gap:8px; align-items:center; color:#dff9ff; font-weight:900; }
+    .pulse { width:10px; height:10px; border-radius:999px; background:#57ebff; box-shadow:0 0 0 0 rgba(87,235,255,.7); animation:pulse 2.6s infinite; }
+    .source-pill { font-size:13px; color:#d7e6f2; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.18); border-radius:999px; padding:7px 11px; }
+    @keyframes pulse { 70% { box-shadow:0 0 0 12px rgba(87,235,255,0); } }
+    .pipe-board { position:relative; height:236px; border-radius:26px; background:linear-gradient(135deg, rgba(5,18,31,.78), rgba(13,57,89,.52)); border:1px solid rgba(255,255,255,.14); overflow:hidden; margin-bottom:16px; }
+    .pipe-board svg.art { position:absolute; inset:0; width:100%; height:100%; }
+    .pipe-label { position:absolute; right:18px; top:16px; }
+    .pipe-label small { display:block; color:#9eb5cb; }
+    .pipe-label b { display:block; font-size:20px; color:#fff; }
+    .gauge { position:absolute; left:20px; bottom:18px; width:110px; height:110px; border-radius:50%; background:conic-gradient(from 230deg, var(--water) 0 60%, rgba(255,255,255,.12) 60% 100%); padding:8px; box-shadow:0 16px 34px rgba(0,0,0,.18); }
+    .gauge-inner { width:100%; height:100%; border-radius:50%; background:#0a2038; display:grid; place-items:center; text-align:center; }
+    .gauge-inner b { display:block; font-size:22px; }
+    .gauge-inner small { color:#a0b8cd; display:block; margin-top:-2px; }
+    .chip-row { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px; }
+    .chip { display:inline-flex; align-items:center; gap:8px; padding:10px 12px; border-radius:999px; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.16); color:#e9f7ff; font-size:14px; }
+    .fact-grid { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    .fact-card { border-radius:20px; padding:16px; background:rgba(255,255,255,.1); border:1px solid rgba(255,255,255,.16); min-height:114px; }
+    .fact-icon { width:34px; height:34px; display:grid; place-items:center; border-radius:12px; background:rgba(255,255,255,.12); color:#8defff; margin-bottom:10px; }
+    .fact-card small { display:block; color:#adc3d6; margin-bottom:6px; }
+    .fact-card strong { display:block; color:#fff; font-size:18px; line-height:1.35; }
+    .rating-note { margin-top:12px; border-radius:18px; padding:14px 15px; background:rgba(255,145,43,.12); border:1px solid rgba(255,145,43,.24); color:#ffe7ca; font-size:14px; }
+    .ribbon-wrap { max-width:var(--max); margin:-20px auto 56px; padding:0 20px; position:relative; z-index:3; }
+    .ribbon { display:grid; grid-template-columns:repeat(4, 1fr); gap:12px; border-radius:26px; background:#fff; border:1px solid var(--line); box-shadow:var(--soft); padding:12px; }
+    .ribbon-item { padding:18px; border-radius:20px; background:linear-gradient(180deg, #fff, #f5fbff); border:1px solid rgba(7,17,31,.07); }
+    .ribbon-item small { display:block; color:var(--muted); font-weight:800; }
+    .ribbon-item strong { display:block; font-size:20px; line-height:1.35; margin-top:4px; }
+    section { max-width:var(--max); margin:0 auto; padding:42px 20px; }
+    .section-head { display:grid; grid-template-columns:.92fr 1.08fr; gap:24px; align-items:end; margin-bottom:24px; }
+    .section-head p { margin:0; font-size:18px; color:var(--muted); max-width:640px; }
+    .section-head h2 { margin:6px 0 0; font-size:clamp(32px, 4.5vw, 56px); line-height:1.03; letter-spacing:-.04em; }
+    .intent-grid { display:grid; grid-template-columns:repeat(3, 1fr); gap:18px; }
+    .intent-card { position:relative; overflow:hidden; border-radius:28px; background:#fff; border:1px solid var(--line); box-shadow:var(--soft); padding:25px; min-height:280px; }
+    .intent-card:before { content:''; position:absolute; inset:auto -26% -44% auto; width:220px; height:220px; border-radius:50%; background:radial-gradient(circle, rgba(30,182,212,.18), transparent 70%); }
+    .intent-icon { width:42px; height:42px; display:grid; place-items:center; border-radius:14px; background:#0a1326; color:#fff; margin-bottom:20px; }
+    .intent-card h3 { margin:0 0 12px; font-size:24px; line-height:1.2; }
+    .intent-card p { margin:0 0 18px; color:#5a6b7c; }
+    .intent-note { display:inline-flex; border-radius:999px; padding:8px 12px; background:#effaff; color:#006f7f; font-weight:900; font-size:13px; }
+    .split { display:grid; grid-template-columns:1fr 1fr; gap:20px; align-items:stretch; }
+    .panel { border-radius:32px; padding:30px; background:#fff; border:1px solid var(--line); box-shadow:var(--soft); }
+    .panel.dark { background:linear-gradient(140deg, #09182d, #103158); color:#fff; }
+    .panel.dark p { color:#d8e7f3; }
+    .panel h3 { margin:0 0 12px; font-size:32px; line-height:1.1; letter-spacing:-.03em; }
+    .panel p { margin:0 0 18px; color:var(--muted); }
+    .check-list { display:grid; gap:12px; }
+    .check { display:flex; gap:11px; align-items:flex-start; }
+    .check:before { content:''; width:22px; height:22px; flex:0 0 auto; border-radius:50%; background:linear-gradient(135deg, var(--water), var(--water-2)); box-shadow:0 8px 18px rgba(30,182,212,.22); margin-top:3px; }
+    .source-grid { display:grid; gap:12px; }
+    .source-card { border-radius:18px; background:#f7fbff; border:1px solid var(--line); padding:16px; }
+    .source-card small { display:block; color:var(--muted); font-weight:800; }
+    .source-card strong { display:block; margin-top:4px; }
+    .source-note { color:var(--muted); margin-top:14px; }
+    .source-links { margin:14px 0 0; padding-left:18px; color:#12637b; }
+    .source-links li + li { margin-top:8px; }
+    .cta-band { max-width:var(--max); margin:32px auto; padding:0 20px; }
+    .cta-card { border-radius:34px; padding:30px; background:linear-gradient(135deg, #07213d, #0b426a 58%, #063d35); color:#fff; box-shadow:var(--shadow); display:grid; grid-template-columns:1fr auto; gap:24px; align-items:center; }
+    .cta-card h2 { margin:0; font-size:clamp(30px, 4vw, 48px); line-height:1.05; letter-spacing:-.04em; }
+    .cta-card p { margin:10px 0 0; color:#d3e6f1; font-size:17px; max-width:700px; }
+    .faq-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .faq { border-radius:22px; background:#fff; border:1px solid var(--line); padding:22px; box-shadow:0 8px 24px rgba(7,17,31,.05); }
+    .faq h3 { margin:0 0 8px; font-size:20px; }
+    .faq p { margin:0; color:var(--muted); }
+    .contact-wrap { padding-bottom:96px; }
+    .contact-card { border-radius:38px; background:#fff; border:1px solid var(--line); box-shadow:var(--shadow); overflow:hidden; display:grid; grid-template-columns:1fr 1fr; }
+    .contact-copy { padding:36px; }
+    .contact-copy h2 { margin:0 0 12px; font-size:clamp(34px, 4.4vw, 56px); line-height:1.03; letter-spacing:-.045em; }
+    .contact-copy p { color:var(--muted); font-size:18px; }
+    .contact-actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; }
+    .contact-meta { background:linear-gradient(140deg, #09182d, #103159); color:#fff; padding:36px; display:grid; gap:14px; align-content:center; }
+    .meta-row { display:flex; justify-content:space-between; gap:18px; padding:15px; border-radius:18px; background:rgba(255,255,255,.08); border:1px solid rgba(255,255,255,.12); }
+    .meta-row span { display:flex; gap:10px; align-items:center; }
+    .meta-row small { color:#a9c4d7; }
+    .meta-row strong { max-width:58%; text-align:right; }
+    .footer-note { text-align:center; font-size:13px; color:#627486; margin-top:18px; }
+    .sticky-mobile { display:none; position:fixed; left:12px; right:12px; bottom:12px; z-index:40; background:#091426; border:1px solid rgba(255,255,255,.14); border-radius:22px; padding:10px; box-shadow:0 18px 40px rgba(0,0,0,.28); gap:8px; }
+    .sticky-mobile a { flex:1; min-height:48px; padding:10px 12px; border-radius:16px; display:grid; place-items:center; font-weight:950; text-align:center; }
+    .sticky-mobile .call { background:linear-gradient(135deg, var(--action), #ffb562); color:var(--action-ink); }
+    .sticky-mobile .details { background:rgba(255,255,255,.1); color:#fff; }
+    @media (prefers-reduced-motion:no-preference) {
+      .hero-card { animation:floatIn .7s ease both; }
+      .btn, .mini-btn, .intent-card { transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+      .intent-card:hover { transform:translateY(-4px); box-shadow:0 20px 34px rgba(8,20,38,.12); }
+    }
+    @keyframes floatIn { from { opacity:0; transform:translateY(12px); } to { opacity:1; transform:translateY(0); } }
+    @media (max-width:980px) {
+      .nav-links { display:none; } .hero-card { padding:26px; border-radius:32px; } .hero-grid, .section-head, .split, .contact-card { grid-template-columns:1fr; }
+      .hero-copy { min-height:auto; } .hero-side { min-height:auto; } .console { transform:none; min-height:auto; } .ribbon, .intent-grid, .faq-grid { grid-template-columns:1fr 1fr; }
+      .cta-card { grid-template-columns:1fr; }
+    }
+    @media (max-width:640px) {
+      nav { padding:12px 14px; } .hero { padding:0 12px 28px; margin-top:18px; } .hero-card { padding:20px; border-radius:28px; } h1 { font-size:44px; }
+      .hero-sub { font-size:17px; margin:18px 0; } .btn { width:100%; padding:14px 16px; } .hero-actions { gap:9px; } .hero-micro { gap:5px; }
+      .console { padding:14px; border-radius:24px; } .pipe-board { height:208px; } .gauge { width:96px; height:96px; } .fact-grid, .ribbon, .intent-grid, .faq-grid { grid-template-columns:1fr; }
+      .ribbon-wrap { margin:12px auto 28px; padding:0 12px; } section { padding:32px 12px; } .section-head { gap:10px; } .section-head h2 { font-size:36px; }
+      .section-head p { font-size:16px; } .panel, .contact-copy, .contact-meta { padding:24px; } .cta-band { padding:0 12px; } .cta-card { padding:24px; border-radius:28px; }
+      .contact-card { border-radius:28px; } .meta-row { display:block; } .meta-row strong { max-width:100%; text-align:left; margin-top:8px; display:block; } .sticky-mobile { display:none; } .contact-wrap { padding-bottom:40px; }
+      .mini-btn:not(.primary) { display:none; }
+    }
+  </style>
+</head>
+<body>
+  <!-- ARGUS-WGS-US-PLUMBERS-E5-44-207b63a5af -->
+  <div class="top-banner">
+    <div class="inner"><span class="dot"></span><span><strong>Demo concept only</strong> — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results.</span></div>
+  </div>
+  <div class="nav-wrap">
+    <nav aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Easy Flow Plumbing home">
+        <div class="brand-mark">P</div>
+        <div class="brand-copy"><strong>Easy Flow Plumbing</strong><small>Plumber · Milwaukee, Wisconsin</small></div>
+      </a>
+      <div class="nav-links">
+        <a href="#clarity">Why this helps</a>
+        <a href="#sources">Public facts</a>
+        <a href="#faq">Questions</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        
+        <a class="mini-btn primary" href="tel:+14143880292">Call now</a>
+      </div>
+    </nav>
+  </div>
+  <main id="top">
+    <header class="hero">
+      <div class="hero-card">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">A call-first plumbing concept for a public-listing-only business path</div>
+            <h1>Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin.</h1>
+            <p class="hero-sub">This unofficial concept shows how <strong>Easy Flow Plumbing</strong> could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="tel:+14143880292"><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M5 4h4l2 5-2 2a16 16 0 0 0 6 6l2-2 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2Z' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg> <span>Call Easy Flow Plumbing</span></a>
+              
+              <a class="btn btn-ghost" href="#sources"><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M8 6h12M8 12h12M8 18h12' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'/><circle cx='4' cy='6' r='1.2' fill='currentColor'/><circle cx='4' cy='12' r='1.2' fill='currentColor'/><circle cx='4' cy='18' r='1.2' fill='currentColor'/></svg> <span>See the public fact block</span></a>
+            </div>
+            <div class="hero-micro">
+              <span><i>●</i> Built only from public facts captured upstream for Milwaukee, Wisconsin.</span>
+              <span><i>●</i> No form, no booking widget, no analytics, and no remote scripts.</span>
+              <span><i>●</i> Uses sourced category language only: Plumber.</span>
+            </div>
+          </div>
+          <div class="hero-side" aria-label="Public fact summary panel">
+            <div class="console">
+              <div class="console-head">
+                <div class="status"><span class="pulse"></span> Mobile-first contact path shown</div>
+                <div class="source-pill">Public-source concept marker</div>
+              </div>
+              <div class="pipe-board" aria-hidden="true">
+                <svg class="art" viewBox="0 0 520 240">
+                  <defs>
+                    <linearGradient id="pipeLine" x1="0" x2="1"><stop offset="0" stop-color="#1eb6d4"/><stop offset=".55" stop-color="#71d8ef"/><stop offset="1" stop-color="#ff922b"/></linearGradient>
+                    <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+                  </defs>
+                  <path d="M480 58 H330 C288 58 288 118 246 118 H168 C124 118 124 178 80 178 H38" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="20" stroke-linecap="round"/>
+                  <path d="M480 58 H330 C288 58 288 118 246 118 H168 C124 118 124 178 80 178 H38" fill="none" stroke="url(#pipeLine)" stroke-width="7" stroke-linecap="round" stroke-dasharray="16 13" filter="url(#glow)"/>
+                  <circle cx="480" cy="58" r="18" fill="#1eb6d4" opacity=".95"/><circle cx="246" cy="118" r="16" fill="#71d8ef" opacity=".9"/><circle cx="38" cy="178" r="18" fill="#ff922b" opacity=".95"/>
+                  <path d="M415 166 q22 -43 44 0 q-4 33 -44 33 q-40 0 -44 -33" fill="rgba(30,182,212,.16)" stroke="rgba(30,182,212,.55)" stroke-width="2"/>
+                </svg>
+                <div class="pipe-label"><small>Core promise</small><b>Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path.</b></div>
+                <div class="gauge"><div class="gauge-inner"><div><b>Clearer</b><small>before the call</small></div></div></div>
+              </div>
+              <div class="chip-row">
+                <div class="chip"><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M5 4h4l2 5-2 2a16 16 0 0 0 6 6l2-2 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2Z' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg><span>+1 414-388-0292</span></div>
+                <div class="chip"><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z' fill='none' stroke='currentColor' stroke-width='1.8'/><circle cx='12' cy='10' r='2.5' fill='none' stroke='currentColor' stroke-width='1.8'/></svg><span>Milwaukee, Wisconsin</span></div>
+                <div class='chip'><svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9' fill='none' stroke='currentColor' stroke-width='1.8'/><path d='M12 7v5l3 2' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg><span>Public listing showed open 24 hours.</span></div>
+              </div>
+              <div class="fact-grid"><div class='fact-card'><div class='fact-icon'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M5 4h4l2 5-2 2a16 16 0 0 0 6 6l2-2 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2Z' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg></div><small>Public phone</small><strong>+1 414-388-0292</strong></div><div class='fact-card'><div class='fact-icon'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z' fill='none' stroke='currentColor' stroke-width='1.8'/><circle cx='12' cy='10' r='2.5' fill='none' stroke='currentColor' stroke-width='1.8'/></svg></div><small>Location cue</small><strong>Milwaukee, Wisconsin</strong></div><div class='fact-card'><div class='fact-icon'><svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9' fill='none' stroke='currentColor' stroke-width='1.8'/><path d='M12 7v5l3 2' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg></div><small>Hours signal</small><strong>Public listing showed open 24 hours.</strong></div><div class='fact-card'><div class='fact-icon'><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M4 9h7a3 3 0 1 1 0 6H9' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/><path d='M15 9h5v6h-5' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/><path d='M9 15v5' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'/></svg></div><small>Service label used</small><strong>Plumber</strong></div></div>
+              <div class='rating-note'>Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="ribbon-wrap">
+      <div class="ribbon" aria-label="Public contact ribbon">
+        <div class="ribbon-item"><small>Business</small><strong>Easy Flow Plumbing</strong></div>
+        <div class="ribbon-item"><small>Category used</small><strong>Plumber</strong></div>
+        <div class="ribbon-item"><small>Location cue</small><strong>Milwaukee, Wisconsin</strong></div>
+        <div class="ribbon-item"><small>Primary CTA</small><strong>+1 414-388-0292</strong></div>
+      </div>
+    </div>
+
+    <section id="clarity">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" style="color:#0c7487;">Decision-first UX</div>
+          <h2>A local service page works better when the customer does not have to guess.</h2>
+        </div>
+        <p>This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces?</p>
+      </div>
+      <div class="intent-grid">
+        <article class="intent-card">
+          <div class="intent-icon"><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M12 3s5 6 5 10a5 5 0 1 1-10 0c0-4 5-10 5-10Z' fill='none' stroke='currentColor' stroke-width='1.8'/></svg></div>
+          <h3>Start with the real mobile question</h3>
+          <p>The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll.</p>
+          <span class="intent-note">Customer emotion: clarity before action</span>
+        </article>
+        <article class="intent-card">
+          <div class="intent-icon"><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M4 9h7a3 3 0 1 1 0 6H9' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/><path d='M15 9h5v6h-5' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/><path d='M9 15v5' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'/></svg></div>
+          <h3>Keep public facts close to the CTA</h3>
+          <p>Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together.</p>
+          <span class="intent-note">Trust near action</span>
+        </article>
+        <article class="intent-card">
+          <div class="intent-icon"><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M14 4a5 5 0 0 0 6 6l-8 8a2 2 0 0 1-3-3l8-8a5 5 0 0 0-3-3Z' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg></div>
+          <h3>Do not invent services or promises</h3>
+          <p>Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof.</p>
+          <span class="intent-note">Thin-public-facts safe mode</span>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <div class="split">
+        <article class="panel dark">
+          <div class="eyebrow">Why a standalone page matters</div>
+          <h3>Not a prettier listing — a cleaner decision path.</h3>
+          <p>The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site.</p>
+          <div class="check-list">
+            <div class="check">The call CTA is repeated in the hero, the mid-page band, and the contact block.</div>
+            <div class="check">The public-source boundary stays visible so the page does not overclaim on behalf of the business.</div>
+            <div class="check">Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template.</div>
+          </div>
+        </article>
+        <article class="panel" id="sources">
+          <div class="eyebrow">Public fact stack</div>
+          <h3>What this concept is allowed to say.</h3>
+          <p>These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim.</p>
+          <div class="source-grid">
+            <div class="source-card"><small>Website status</small><strong>No standalone business site was found in the public surfaces checked.</strong></div>
+            <div class="source-card"><small>Phone path</small><strong>+1 414-388-0292</strong></div>
+            <div class="source-card"><small>Location cue</small><strong>Milwaukee, Wisconsin</strong></div>
+            <div class="source-card"><small>Claim boundary</small><strong>No forms, no analytics, no live booking, no official affiliation claim.</strong></div>
+          </div>
+          <p class='source-note'>Public business-listing sources were reviewed in the upstream brief; no direct URL is exposed in this demo snapshot.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="cta-band">
+      <div class="cta-card">
+        <div>
+          <h2>If the listing-only path becomes a dedicated page, the next step gets easier.</h2>
+          <p>This is the proof concept: show the business name, public location cues, and phone path in one place so the visitor can decide faster from mobile.</p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="tel:+14143880292"><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M5 4h4l2 5-2 2a16 16 0 0 0 6 6l2-2 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2Z' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg> <span>Call Easy Flow Plumbing</span></a>
+          
+        </div>
+      </div>
+    </div>
+
+    <section id="faq">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow" style="color:#0c7487;">Search + hesitation reduction</div>
+          <h2>Questions a real owner-facing page should answer early.</h2>
+        </div>
+        <p>These answers stay inside the evidence boundary. They reduce confusion without pretending to know unsourced service details, pricing, licensing, warranties, or response times.</p>
+      </div>
+      <div class="faq-grid"><article class='faq'><h3>Why build a concept page for Easy Flow Plumbing?</h3><p>Because public listings can scatter key details. A single page can show what Easy Flow Plumbing does, where the business appears to operate, and how to call from a phone without extra guesswork.</p></article><article class='faq'><h3>What facts here come from public sources?</h3><p>This concept only uses public business-name, category, location, phone, and any visible hours or rating signal captured in the upstream brief for Milwaukee, Wisconsin.</p></article><article class='faq'><h3>Does this concept claim official affiliation or live booking?</h3><p>No. It is an unofficial demo concept with no lead form, no booking widget, no analytics, and no claim of affiliation or promised outcomes.</p></article><article class='faq'><h3>What is the clearest next action for a mobile visitor?</h3><p>Call Easy Flow Plumbing at +1 414-388-0292 if the visitor wants to use the public phone path shown in the listing evidence.</p></article><article class='faq'><h3>What still needs owner-supplied proof later?</h3><p>Review text, service detail depth, licensing/insurance proof, response-time promises, gallery assets, and any exact service-area commitments for Easy Flow Plumbing would need owner confirmation before a real site could claim them.</p></article><article class='faq'><h3>What about public hours or rating signals?</h3><p>Public listing showed open 24 hours. Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal.</p></article></div>
+    </section>
+
+    <section class="contact-wrap" id="contact">
+      <div class="contact-card">
+        <div class="contact-copy">
+          <div class="eyebrow" style="color:#0c7487;">Primary action</div>
+          <h2>Keep the call path obvious.</h2>
+          <p>This concept ends where a local-service buyer usually wants to end: a visible public phone path, a location cue, and a clean boundary around what is public versus what still needs owner confirmation.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="tel:+14143880292"><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M5 4h4l2 5-2 2a16 16 0 0 0 6 6l2-2 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2Z' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg> <span>Call Easy Flow Plumbing</span></a>
+            
+          </div>
+          <div class="footer-note">Demo concept only — not affiliated with the business, not the business&#x27;s live site, and no promise of results.</div>
+        </div>
+        <div class="contact-meta">
+          <div class="meta-row"><span><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M5 4h4l2 5-2 2a16 16 0 0 0 6 6l2-2 5 2v4a2 2 0 0 1-2 2A17 17 0 0 1 3 6a2 2 0 0 1 2-2Z' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg><small>Public phone</small></span><strong>+1 414-388-0292</strong></div>
+          <div class="meta-row"><span><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z' fill='none' stroke='currentColor' stroke-width='1.8'/><circle cx='12' cy='10' r='2.5' fill='none' stroke='currentColor' stroke-width='1.8'/></svg><small>Location cue</small></span><strong>Milwaukee, Wisconsin</strong></div>
+          <div class="meta-row"><span><svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='9' fill='none' stroke='currentColor' stroke-width='1.8'/><path d='M12 7v5l3 2' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/></svg><small>Hours signal</small></span><strong>Public listing showed open 24 hours.</strong></div>
+          
+          <div class='meta-row'><span><svg viewBox='0 0 24 24' aria-hidden='true'><path d='M8 6h12M8 12h12M8 18h12' fill='none' stroke='currentColor' stroke-width='1.8' stroke-linecap='round'/><circle cx='4' cy='6' r='1.2' fill='currentColor'/><circle cx='4' cy='12' r='1.2' fill='currentColor'/><circle cx='4' cy='18' r='1.2' fill='currentColor'/></svg><small>Public rating signal</small></span><strong>1.0</strong></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div class="sticky-mobile">
+    <a class="call" href="tel:+14143880292">Call now</a>
+    <a class="details" href="#sources">Public facts</a>
+  </div>
+</body>
+</html>

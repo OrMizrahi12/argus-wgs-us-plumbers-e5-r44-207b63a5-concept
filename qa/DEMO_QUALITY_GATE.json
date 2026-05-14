@@ -1,0 +1,2511 @@
+{
+  "schema": "argus_demo_quality_gate_v1_3_kfir_semantic_color_iconography_mobile_qa",
+  "generated_at": "2026-05-14T19:14:10Z",
+  "index_path": "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html",
+  "design_brief_path": "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/DESIGN_BRIEF.json",
+  "min_score": 8.0,
+  "passed": true,
+  "weighted_score_10": 9.5,
+  "blockers": [],
+  "warnings": [
+    "generic_template_smell: business name, template"
+  ],
+  "scores": {
+    "design_brief_completeness": {
+      "score": 1.5,
+      "max": 1.5,
+      "evidence": [
+        "present_fields=50/50",
+        "brief_present"
+      ]
+    },
+    "business_specificity": {
+      "score": 1.2,
+      "max": 1.5,
+      "evidence": [
+        "business_name_present",
+        "city_or_service_area_present",
+        "category_or_service_language_present",
+        "public_fact_boundary_present",
+        "demo_boundary_present",
+        "generic_smell_penalty"
+      ]
+    },
+    "sca_information_architecture": {
+      "score": 2.0,
+      "max": 2.0,
+      "evidence": [
+        "h1_present",
+        "h2_count=4",
+        "section_count=15",
+        "service_intent_language",
+        "trust_stack_language",
+        "faq_or_question_block",
+        "contact_action_path",
+        "meta_description_present",
+        "title_present"
+      ]
+    },
+    "cta_architecture": {
+      "score": 1.8,
+      "max": 2.0,
+      "evidence": [
+        "cta_candidates=6",
+        "safe_action_links=6",
+        "primary_cta_text_present",
+        "cta_appears_early_in_document",
+        "sticky_or_fixed_mobile_cta_cue",
+        "rendered_mobile_first_viewport_actions=2"
+      ]
+    },
+    "visual_craft": {
+      "score": 2.0,
+      "max": 2.0,
+      "evidence": [
+        "color_tokens=90",
+        "gradient_or_depth_treatment",
+        "subtle_motion_or_microinteraction_cue",
+        "reduced_motion_support_cue",
+        "shadow_depth",
+        "intentional_shape_radius",
+        "font_family_declared",
+        "grid_or_flex_layout",
+        "typographic_tuning",
+        "section_rhythm",
+        "component_motifs_cards_badges",
+        "professional_iconography_cue_svg_count=19",
+        "semantic_color_roles_documented"
+      ]
+    },
+    "mobile_conversion_basics": {
+      "score": 1.0,
+      "max": 1.0,
+      "evidence": [
+        "viewport_meta",
+        "lang=en dir=ltr",
+        "responsive_media_query",
+        "tap_target_or_button_padding_cue",
+        "rendered_mobile_first_viewport_cta",
+        "screenshots_captured"
+      ]
+    }
+  },
+  "evidence": {
+    "title": "Easy Flow Plumbing | Plumbing in Milwaukee, Wisconsin — Demo concept",
+    "meta_description_present": true,
+    "noindex_present": true,
+    "viewport_meta_present": true,
+    "lang": "en",
+    "dir": "ltr",
+    "h1_count": 1,
+    "h2_count": 4,
+    "section_count": 15,
+    "disclaimer_hits": [
+      "demo concept only",
+      "not affiliated"
+    ],
+    "links_total": 12,
+    "buttons_total": 0,
+    "cta_candidates_count": 6,
+    "safe_action_links_count": 6,
+    "action_link_kinds": [
+      "tel"
+    ],
+    "forms": [],
+    "risky_claim_patterns_hit": [],
+    "generic_smells": [
+      "business name",
+      "template"
+    ],
+    "css_color_tokens_count": 90,
+    "svg_icon_count": 19,
+    "critical_kfir_brief_fields": [
+      "or_approved_kfir_level_standard_applied",
+      "text_emphasis_map",
+      "monochrome_failure_check",
+      "motion_and_depth_system",
+      "gradients_and_depth",
+      "reduced_motion_support",
+      "iconography_visual_cue_system",
+      "local_inline_svg_only",
+      "conversion_semantics",
+      "service_niche",
+      "proof",
+      "warning_or_boundary",
+      "mobile_render_qa_plan",
+      "required_viewports_px",
+      "horizontal_overflow_check",
+      "sticky_cta_overlap_check",
+      "icon_render_check"
+    ],
+    "design_brief": {
+      "present": true,
+      "present_fields": [
+        "or_approved_kfir_level_standard_applied",
+        "business_archetype",
+        "customer_emotional_state",
+        "primary_conversion_action",
+        "visual_direction",
+        "mood",
+        "palette",
+        "typography",
+        "text_emphasis_map",
+        "monochrome_failure_check",
+        "imagery_or_icon_style",
+        "layout_motif",
+        "motion_and_depth_system",
+        "animation_style",
+        "allowed_motion",
+        "forbidden_motion",
+        "gradients_and_depth",
+        "reduced_motion_support",
+        "element_placement_strategy",
+        "first_eye_landing_target",
+        "primary_cta_zone",
+        "trust_near_cta",
+        "section_decision_sequence",
+        "rtl_layout_notes",
+        "mobile_thumb_strategy",
+        "iconography_visual_cue_system",
+        "local_inline_svg_only",
+        "conversion_semantics",
+        "niche_color_system",
+        "niche_semantics",
+        "palette_roles",
+        "primary_action",
+        "service_niche",
+        "trust",
+        "proof",
+        "warning_or_boundary",
+        "element_color_roles",
+        "contrast_targets",
+        "above_fold_psychology",
+        "immediate_problem_or_need",
+        "desired_outcome",
+        "trust_signal",
+        "primary_cta",
+        "cta_map",
+        "persuasion_stack",
+        "mobile_render_qa_plan",
+        "required_viewports_px",
+        "horizontal_overflow_check",
+        "sticky_cta_overlap_check",
+        "icon_render_check"
+      ],
+      "missing_fields": [],
+      "completion_ratio": 1.0
+    },
+    "rendered": {
+      "render_available": true,
+      "mobile_first_viewport_customer_actions": 2,
+      "mobile_narrow_first_viewport_customer_actions": 1,
+      "desktop_first_viewport_customer_actions": 2,
+      "screenshots": [
+        "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_narrow_320-quality-gate.png",
+        "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_340-quality-gate.png",
+        "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_360-quality-gate.png",
+        "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_375-quality-gate.png",
+        "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_390-quality-gate.png",
+        "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_412-quality-gate.png",
+        "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_430-quality-gate.png",
+        "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/desktop-quality-gate.png"
+      ],
+      "warnings": [],
+      "overflow_failures": [],
+      "sticky_overlap_failures": []
+    }
+  },
+  "rendered_audit": {
+    "ok": true,
+    "pages": [
+      {
+        "viewport": "mobile_narrow_320",
+        "ok": true,
+        "screenshot": "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_narrow_320-quality-gate.png",
+        "data": {
+          "title": "Easy Flow Plumbing | Plumbing in Milwaukee, Wisconsin — Demo concept",
+          "url": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html",
+          "bodyText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no official affiliation claim. Public business-listing sources were reviewed in the upstream brief; no direct URL is exposed in this demo snapshot. If the listing-only path becomes a dedicated page, the next step gets easier. This is the proof concept: show the business name, public location cues, and phone path in one place so the visitor can decide faster from mobile. Call Easy Flow Plumbing Search + hesitation reduction Questions a real owner-facing page should answer early. These answers stay inside the evidence boundary. They reduce confusion without pretending to know unsourced service details, pricing, licensing, warranties, or response times. Why build a concept page for Easy Flow Plumbing? Because public listings can scatter key details. A single page can show what Easy Flow Plumbing does, where the business appears to operate, and how to call from a phone without extra guesswork. What facts here come from public sources? This concept only uses public business-name, category, location, phone, and any visible hours or rating signal captured in the upstream brief for Milwaukee, Wisconsin. Does this concept claim official affiliation or live booking? No. It is an unofficial demo concept with no lead form, no booking widget, no analytics, and no claim of affiliation or promised outcomes. What is the clearest next action for a mobile visitor? Call Easy Flow Plumbing at +1 414-388-0292 if the visitor wants to use the public phone path shown in the listing evidence. What still needs owner-supplied proof later? Review text, service detail depth, licensing/insurance proof, response-time promises, gallery assets, and any exact service-area commitments for Easy Flow Plumbing would need owner confirmation before a real site could claim them. What about public hours or rating signals? Public listing showed open 24 hours. Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Primary action Keep the call path obvious. This concept ends where a local-service buyer usually wants to end: a visible public phone path, a location cue, and a clean boundary around what is public versus what still needs owner confirmation. Call Easy Flow Plumbing Demo concept only — not affiliated with the business, not the business's live site, and no promise of results. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Public rating signal 1.0",
+          "firstViewportText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | P | Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | Easy Flow Plumbing | Plumber · Milwaukee, Wisconsin | Call now | Call now | A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no of",
+          "actions": [
+            {
+              "text": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top",
+              "aria": "Easy Flow Plumbing home",
+              "label": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Easy Flow Plumbing home file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top brand",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 125,
+                "left": 14,
+                "width": 194,
+                "height": 98,
+                "bottom": 223,
+                "right": 208
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(15, 27, 45)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Why this helps",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "aria": "",
+              "label": "Why this helps file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Questions",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "aria": "",
+              "label": "Questions file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Contact",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "aria": "",
+              "label": "Contact file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 mini-btn primary",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 136,
+                "left": 228,
+                "width": 78,
+                "height": 77,
+                "bottom": 213,
+                "right": 306
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgb(10, 19, 38)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 1025,
+                "left": 36,
+                "width": 258,
+                "height": 83,
+                "bottom": 1108,
+                "right": 294
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "See the public fact block",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "See the public fact block file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources btn btn-ghost",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 1117,
+                "left": 36,
+                "width": 258,
+                "height": 83,
+                "bottom": 1200,
+                "right": 294
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "color": "rgb(236, 247, 255)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 7766,
+                "left": 36,
+                "width": 248,
+                "height": 83,
+                "bottom": 7848,
+                "right": 284
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 10866,
+                "left": 37,
+                "width": 246,
+                "height": 83,
+                "bottom": 10948,
+                "right": 283
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 call",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources details",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": false
+            }
+          ],
+          "bodyBackground": "rgba(0, 0, 0, 0)",
+          "viewport": {
+            "width": 320,
+            "height": 844
+          },
+          "scrollWidth": 320,
+          "bodyScrollWidth": 320,
+          "overflowOffenders": [],
+          "stickyOverlaps": []
+        }
+      },
+      {
+        "viewport": "mobile_340",
+        "ok": true,
+        "screenshot": "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_340-quality-gate.png",
+        "data": {
+          "title": "Easy Flow Plumbing | Plumbing in Milwaukee, Wisconsin — Demo concept",
+          "url": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html",
+          "bodyText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no official affiliation claim. Public business-listing sources were reviewed in the upstream brief; no direct URL is exposed in this demo snapshot. If the listing-only path becomes a dedicated page, the next step gets easier. This is the proof concept: show the business name, public location cues, and phone path in one place so the visitor can decide faster from mobile. Call Easy Flow Plumbing Search + hesitation reduction Questions a real owner-facing page should answer early. These answers stay inside the evidence boundary. They reduce confusion without pretending to know unsourced service details, pricing, licensing, warranties, or response times. Why build a concept page for Easy Flow Plumbing? Because public listings can scatter key details. A single page can show what Easy Flow Plumbing does, where the business appears to operate, and how to call from a phone without extra guesswork. What facts here come from public sources? This concept only uses public business-name, category, location, phone, and any visible hours or rating signal captured in the upstream brief for Milwaukee, Wisconsin. Does this concept claim official affiliation or live booking? No. It is an unofficial demo concept with no lead form, no booking widget, no analytics, and no claim of affiliation or promised outcomes. What is the clearest next action for a mobile visitor? Call Easy Flow Plumbing at +1 414-388-0292 if the visitor wants to use the public phone path shown in the listing evidence. What still needs owner-supplied proof later? Review text, service detail depth, licensing/insurance proof, response-time promises, gallery assets, and any exact service-area commitments for Easy Flow Plumbing would need owner confirmation before a real site could claim them. What about public hours or rating signals? Public listing showed open 24 hours. Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Primary action Keep the call path obvious. This concept ends where a local-service buyer usually wants to end: a visible public phone path, a location cue, and a clean boundary around what is public versus what still needs owner confirmation. Call Easy Flow Plumbing Demo concept only — not affiliated with the business, not the business's live site, and no promise of results. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Public rating signal 1.0",
+          "firstViewportText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | P | Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | Easy Flow Plumbing | Plumber · Milwaukee, Wisconsin | Call now | Call now | A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no of",
+          "actions": [
+            {
+              "text": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top",
+              "aria": "Easy Flow Plumbing home",
+              "label": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Easy Flow Plumbing home file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top brand",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 125,
+                "left": 14,
+                "width": 208,
+                "height": 98,
+                "bottom": 223,
+                "right": 222
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(15, 27, 45)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Why this helps",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "aria": "",
+              "label": "Why this helps file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Questions",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "aria": "",
+              "label": "Questions file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Contact",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "aria": "",
+              "label": "Contact file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 mini-btn primary",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 136,
+                "left": 242,
+                "width": 84,
+                "height": 77,
+                "bottom": 213,
+                "right": 326
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgb(10, 19, 38)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 996,
+                "left": 36,
+                "width": 268,
+                "height": 83,
+                "bottom": 1078,
+                "right": 304
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "See the public fact block",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "See the public fact block file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources btn btn-ghost",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 1087,
+                "left": 36,
+                "width": 268,
+                "height": 83,
+                "bottom": 1170,
+                "right": 304
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "color": "rgb(236, 247, 255)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 7377,
+                "left": 36,
+                "width": 268,
+                "height": 83,
+                "bottom": 7460,
+                "right": 304
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 10264,
+                "left": 37,
+                "width": 266,
+                "height": 83,
+                "bottom": 10347,
+                "right": 303
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 call",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources details",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": false
+            }
+          ],
+          "bodyBackground": "rgba(0, 0, 0, 0)",
+          "viewport": {
+            "width": 340,
+            "height": 844
+          },
+          "scrollWidth": 340,
+          "bodyScrollWidth": 340,
+          "overflowOffenders": [],
+          "stickyOverlaps": []
+        }
+      },
+      {
+        "viewport": "mobile_360",
+        "ok": true,
+        "screenshot": "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_360-quality-gate.png",
+        "data": {
+          "title": "Easy Flow Plumbing | Plumbing in Milwaukee, Wisconsin — Demo concept",
+          "url": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html",
+          "bodyText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no official affiliation claim. Public business-listing sources were reviewed in the upstream brief; no direct URL is exposed in this demo snapshot. If the listing-only path becomes a dedicated page, the next step gets easier. This is the proof concept: show the business name, public location cues, and phone path in one place so the visitor can decide faster from mobile. Call Easy Flow Plumbing Search + hesitation reduction Questions a real owner-facing page should answer early. These answers stay inside the evidence boundary. They reduce confusion without pretending to know unsourced service details, pricing, licensing, warranties, or response times. Why build a concept page for Easy Flow Plumbing? Because public listings can scatter key details. A single page can show what Easy Flow Plumbing does, where the business appears to operate, and how to call from a phone without extra guesswork. What facts here come from public sources? This concept only uses public business-name, category, location, phone, and any visible hours or rating signal captured in the upstream brief for Milwaukee, Wisconsin. Does this concept claim official affiliation or live booking? No. It is an unofficial demo concept with no lead form, no booking widget, no analytics, and no claim of affiliation or promised outcomes. What is the clearest next action for a mobile visitor? Call Easy Flow Plumbing at +1 414-388-0292 if the visitor wants to use the public phone path shown in the listing evidence. What still needs owner-supplied proof later? Review text, service detail depth, licensing/insurance proof, response-time promises, gallery assets, and any exact service-area commitments for Easy Flow Plumbing would need owner confirmation before a real site could claim them. What about public hours or rating signals? Public listing showed open 24 hours. Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Primary action Keep the call path obvious. This concept ends where a local-service buyer usually wants to end: a visible public phone path, a location cue, and a clean boundary around what is public versus what still needs owner confirmation. Call Easy Flow Plumbing Demo concept only — not affiliated with the business, not the business's live site, and no promise of results. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Public rating signal 1.0",
+          "firstViewportText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | P | Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | Easy Flow Plumbing | Plumber · Milwaukee, Wisconsin | Call now | Call now | A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no of",
+          "actions": [
+            {
+              "text": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top",
+              "aria": "Easy Flow Plumbing home",
+              "label": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Easy Flow Plumbing home file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top brand",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 125,
+                "left": 14,
+                "width": 222,
+                "height": 98,
+                "bottom": 223,
+                "right": 236
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(15, 27, 45)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Why this helps",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "aria": "",
+              "label": "Why this helps file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Questions",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "aria": "",
+              "label": "Questions file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Contact",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "aria": "",
+              "label": "Contact file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 mini-btn primary",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 136,
+                "left": 256,
+                "width": 90,
+                "height": 77,
+                "bottom": 213,
+                "right": 346
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgb(10, 19, 38)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 966,
+                "left": 36,
+                "width": 288,
+                "height": 56,
+                "bottom": 1022,
+                "right": 324
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "See the public fact block",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "See the public fact block file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources btn btn-ghost",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 1031,
+                "left": 36,
+                "width": 288,
+                "height": 56,
+                "bottom": 1088,
+                "right": 324
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "color": "rgb(236, 247, 255)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 7062,
+                "left": 36,
+                "width": 288,
+                "height": 56,
+                "bottom": 7119,
+                "right": 324
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 9814,
+                "left": 37,
+                "width": 286,
+                "height": 56,
+                "bottom": 9870,
+                "right": 323
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 call",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources details",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": false
+            }
+          ],
+          "bodyBackground": "rgba(0, 0, 0, 0)",
+          "viewport": {
+            "width": 360,
+            "height": 844
+          },
+          "scrollWidth": 360,
+          "bodyScrollWidth": 360,
+          "overflowOffenders": [],
+          "stickyOverlaps": []
+        }
+      },
+      {
+        "viewport": "mobile_375",
+        "ok": true,
+        "screenshot": "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_375-quality-gate.png",
+        "data": {
+          "title": "Easy Flow Plumbing | Plumbing in Milwaukee, Wisconsin — Demo concept",
+          "url": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html",
+          "bodyText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no official affiliation claim. Public business-listing sources were reviewed in the upstream brief; no direct URL is exposed in this demo snapshot. If the listing-only path becomes a dedicated page, the next step gets easier. This is the proof concept: show the business name, public location cues, and phone path in one place so the visitor can decide faster from mobile. Call Easy Flow Plumbing Search + hesitation reduction Questions a real owner-facing page should answer early. These answers stay inside the evidence boundary. They reduce confusion without pretending to know unsourced service details, pricing, licensing, warranties, or response times. Why build a concept page for Easy Flow Plumbing? Because public listings can scatter key details. A single page can show what Easy Flow Plumbing does, where the business appears to operate, and how to call from a phone without extra guesswork. What facts here come from public sources? This concept only uses public business-name, category, location, phone, and any visible hours or rating signal captured in the upstream brief for Milwaukee, Wisconsin. Does this concept claim official affiliation or live booking? No. It is an unofficial demo concept with no lead form, no booking widget, no analytics, and no claim of affiliation or promised outcomes. What is the clearest next action for a mobile visitor? Call Easy Flow Plumbing at +1 414-388-0292 if the visitor wants to use the public phone path shown in the listing evidence. What still needs owner-supplied proof later? Review text, service detail depth, licensing/insurance proof, response-time promises, gallery assets, and any exact service-area commitments for Easy Flow Plumbing would need owner confirmation before a real site could claim them. What about public hours or rating signals? Public listing showed open 24 hours. Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Primary action Keep the call path obvious. This concept ends where a local-service buyer usually wants to end: a visible public phone path, a location cue, and a clean boundary around what is public versus what still needs owner confirmation. Call Easy Flow Plumbing Demo concept only — not affiliated with the business, not the business's live site, and no promise of results. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Public rating signal 1.0",
+          "firstViewportText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | P | Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | Easy Flow Plumbing | Plumber · Milwaukee, Wisconsin | Call now | Call now | A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no of",
+          "actions": [
+            {
+              "text": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top",
+              "aria": "Easy Flow Plumbing home",
+              "label": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Easy Flow Plumbing home file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top brand",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 102,
+                "left": 14,
+                "width": 233,
+                "height": 98,
+                "bottom": 200,
+                "right": 247
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(15, 27, 45)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Why this helps",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "aria": "",
+              "label": "Why this helps file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Questions",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "aria": "",
+              "label": "Questions file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Contact",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "aria": "",
+              "label": "Contact file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 mini-btn primary",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 113,
+                "left": 267,
+                "width": 94,
+                "height": 77,
+                "bottom": 190,
+                "right": 361
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgb(10, 19, 38)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 900,
+                "left": 36,
+                "width": 303,
+                "height": 56,
+                "bottom": 956,
+                "right": 339
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "See the public fact block",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "See the public fact block file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources btn btn-ghost",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 965,
+                "left": 36,
+                "width": 303,
+                "height": 56,
+                "bottom": 1021,
+                "right": 339
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "color": "rgb(236, 247, 255)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 6943,
+                "left": 36,
+                "width": 303,
+                "height": 56,
+                "bottom": 7000,
+                "right": 339
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 9576,
+                "left": 37,
+                "width": 301,
+                "height": 56,
+                "bottom": 9632,
+                "right": 338
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 call",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources details",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": false
+            }
+          ],
+          "bodyBackground": "rgba(0, 0, 0, 0)",
+          "viewport": {
+            "width": 375,
+            "height": 844
+          },
+          "scrollWidth": 375,
+          "bodyScrollWidth": 375,
+          "overflowOffenders": [],
+          "stickyOverlaps": []
+        }
+      },
+      {
+        "viewport": "mobile_390",
+        "ok": true,
+        "screenshot": "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_390-quality-gate.png",
+        "data": {
+          "title": "Easy Flow Plumbing | Plumbing in Milwaukee, Wisconsin — Demo concept",
+          "url": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html",
+          "bodyText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no official affiliation claim. Public business-listing sources were reviewed in the upstream brief; no direct URL is exposed in this demo snapshot. If the listing-only path becomes a dedicated page, the next step gets easier. This is the proof concept: show the business name, public location cues, and phone path in one place so the visitor can decide faster from mobile. Call Easy Flow Plumbing Search + hesitation reduction Questions a real owner-facing page should answer early. These answers stay inside the evidence boundary. They reduce confusion without pretending to know unsourced service details, pricing, licensing, warranties, or response times. Why build a concept page for Easy Flow Plumbing? Because public listings can scatter key details. A single page can show what Easy Flow Plumbing does, where the business appears to operate, and how to call from a phone without extra guesswork. What facts here come from public sources? This concept only uses public business-name, category, location, phone, and any visible hours or rating signal captured in the upstream brief for Milwaukee, Wisconsin. Does this concept claim official affiliation or live booking? No. It is an unofficial demo concept with no lead form, no booking widget, no analytics, and no claim of affiliation or promised outcomes. What is the clearest next action for a mobile visitor? Call Easy Flow Plumbing at +1 414-388-0292 if the visitor wants to use the public phone path shown in the listing evidence. What still needs owner-supplied proof later? Review text, service detail depth, licensing/insurance proof, response-time promises, gallery assets, and any exact service-area commitments for Easy Flow Plumbing would need owner confirmation before a real site could claim them. What about public hours or rating signals? Public listing showed open 24 hours. Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Primary action Keep the call path obvious. This concept ends where a local-service buyer usually wants to end: a visible public phone path, a location cue, and a clean boundary around what is public versus what still needs owner confirmation. Call Easy Flow Plumbing Demo concept only — not affiliated with the business, not the business's live site, and no promise of results. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Public rating signal 1.0",
+          "firstViewportText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | P | Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | Easy Flow Plumbing | Plumber · Milwaukee, Wisconsin | Call now | Call now | A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no of",
+          "actions": [
+            {
+              "text": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top",
+              "aria": "Easy Flow Plumbing home",
+              "label": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Easy Flow Plumbing home file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top brand",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 102,
+                "left": 14,
+                "width": 244,
+                "height": 98,
+                "bottom": 200,
+                "right": 258
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(15, 27, 45)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Why this helps",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "aria": "",
+              "label": "Why this helps file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Questions",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "aria": "",
+              "label": "Questions file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Contact",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "aria": "",
+              "label": "Contact file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 mini-btn primary",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 113,
+                "left": 278,
+                "width": 98,
+                "height": 77,
+                "bottom": 190,
+                "right": 376
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgb(10, 19, 38)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 900,
+                "left": 36,
+                "width": 318,
+                "height": 56,
+                "bottom": 956,
+                "right": 354
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "See the public fact block",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "See the public fact block file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources btn btn-ghost",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 965,
+                "left": 36,
+                "width": 318,
+                "height": 56,
+                "bottom": 1021,
+                "right": 354
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "color": "rgb(236, 247, 255)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 6786,
+                "left": 36,
+                "width": 318,
+                "height": 56,
+                "bottom": 6843,
+                "right": 354
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 9393,
+                "left": 37,
+                "width": 316,
+                "height": 56,
+                "bottom": 9449,
+                "right": 353
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 call",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources details",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": false
+            }
+          ],
+          "bodyBackground": "rgba(0, 0, 0, 0)",
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "scrollWidth": 390,
+          "bodyScrollWidth": 390,
+          "overflowOffenders": [],
+          "stickyOverlaps": []
+        }
+      },
+      {
+        "viewport": "mobile_412",
+        "ok": true,
+        "screenshot": "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_412-quality-gate.png",
+        "data": {
+          "title": "Easy Flow Plumbing | Plumbing in Milwaukee, Wisconsin — Demo concept",
+          "url": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html",
+          "bodyText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no official affiliation claim. Public business-listing sources were reviewed in the upstream brief; no direct URL is exposed in this demo snapshot. If the listing-only path becomes a dedicated page, the next step gets easier. This is the proof concept: show the business name, public location cues, and phone path in one place so the visitor can decide faster from mobile. Call Easy Flow Plumbing Search + hesitation reduction Questions a real owner-facing page should answer early. These answers stay inside the evidence boundary. They reduce confusion without pretending to know unsourced service details, pricing, licensing, warranties, or response times. Why build a concept page for Easy Flow Plumbing? Because public listings can scatter key details. A single page can show what Easy Flow Plumbing does, where the business appears to operate, and how to call from a phone without extra guesswork. What facts here come from public sources? This concept only uses public business-name, category, location, phone, and any visible hours or rating signal captured in the upstream brief for Milwaukee, Wisconsin. Does this concept claim official affiliation or live booking? No. It is an unofficial demo concept with no lead form, no booking widget, no analytics, and no claim of affiliation or promised outcomes. What is the clearest next action for a mobile visitor? Call Easy Flow Plumbing at +1 414-388-0292 if the visitor wants to use the public phone path shown in the listing evidence. What still needs owner-supplied proof later? Review text, service detail depth, licensing/insurance proof, response-time promises, gallery assets, and any exact service-area commitments for Easy Flow Plumbing would need owner confirmation before a real site could claim them. What about public hours or rating signals? Public listing showed open 24 hours. Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Primary action Keep the call path obvious. This concept ends where a local-service buyer usually wants to end: a visible public phone path, a location cue, and a clean boundary around what is public versus what still needs owner confirmation. Call Easy Flow Plumbing Demo concept only — not affiliated with the business, not the business's live site, and no promise of results. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Public rating signal 1.0",
+          "firstViewportText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | P | Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | Easy Flow Plumbing | Plumber · Milwaukee, Wisconsin | Call now | Call now | A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no of",
+          "actions": [
+            {
+              "text": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top",
+              "aria": "Easy Flow Plumbing home",
+              "label": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Easy Flow Plumbing home file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top brand",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 106,
+                "left": 14,
+                "width": 259,
+                "height": 70,
+                "bottom": 176,
+                "right": 273
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(15, 27, 45)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Why this helps",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "aria": "",
+              "label": "Why this helps file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Questions",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "aria": "",
+              "label": "Questions file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Contact",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "aria": "",
+              "label": "Contact file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 mini-btn primary",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 102,
+                "left": 293,
+                "width": 105,
+                "height": 77,
+                "bottom": 179,
+                "right": 398
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgb(10, 19, 38)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 824,
+                "left": 36,
+                "width": 340,
+                "height": 56,
+                "bottom": 880,
+                "right": 376
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "See the public fact block",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "See the public fact block file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources btn btn-ghost",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 889,
+                "left": 36,
+                "width": 340,
+                "height": 56,
+                "bottom": 946,
+                "right": 376
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "color": "rgb(236, 247, 255)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 6464,
+                "left": 36,
+                "width": 340,
+                "height": 56,
+                "bottom": 6521,
+                "right": 376
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 8962,
+                "left": 37,
+                "width": 338,
+                "height": 56,
+                "bottom": 9018,
+                "right": 375
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 call",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources details",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": false
+            }
+          ],
+          "bodyBackground": "rgba(0, 0, 0, 0)",
+          "viewport": {
+            "width": 412,
+            "height": 844
+          },
+          "scrollWidth": 412,
+          "bodyScrollWidth": 412,
+          "overflowOffenders": [],
+          "stickyOverlaps": []
+        }
+      },
+      {
+        "viewport": "mobile_430",
+        "ok": true,
+        "screenshot": "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/mobile_430-quality-gate.png",
+        "data": {
+          "title": "Easy Flow Plumbing | Plumbing in Milwaukee, Wisconsin — Demo concept",
+          "url": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html",
+          "bodyText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no official affiliation claim. Public business-listing sources were reviewed in the upstream brief; no direct URL is exposed in this demo snapshot. If the listing-only path becomes a dedicated page, the next step gets easier. This is the proof concept: show the business name, public location cues, and phone path in one place so the visitor can decide faster from mobile. Call Easy Flow Plumbing Search + hesitation reduction Questions a real owner-facing page should answer early. These answers stay inside the evidence boundary. They reduce confusion without pretending to know unsourced service details, pricing, licensing, warranties, or response times. Why build a concept page for Easy Flow Plumbing? Because public listings can scatter key details. A single page can show what Easy Flow Plumbing does, where the business appears to operate, and how to call from a phone without extra guesswork. What facts here come from public sources? This concept only uses public business-name, category, location, phone, and any visible hours or rating signal captured in the upstream brief for Milwaukee, Wisconsin. Does this concept claim official affiliation or live booking? No. It is an unofficial demo concept with no lead form, no booking widget, no analytics, and no claim of affiliation or promised outcomes. What is the clearest next action for a mobile visitor? Call Easy Flow Plumbing at +1 414-388-0292 if the visitor wants to use the public phone path shown in the listing evidence. What still needs owner-supplied proof later? Review text, service detail depth, licensing/insurance proof, response-time promises, gallery assets, and any exact service-area commitments for Easy Flow Plumbing would need owner confirmation before a real site could claim them. What about public hours or rating signals? Public listing showed open 24 hours. Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Primary action Keep the call path obvious. This concept ends where a local-service buyer usually wants to end: a visible public phone path, a location cue, and a clean boundary around what is public versus what still needs owner confirmation. Call Easy Flow Plumbing Demo concept only — not affiliated with the business, not the business's live site, and no promise of results. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Public rating signal 1.0",
+          "firstViewportText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | P | Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | Easy Flow Plumbing | Plumber · Milwaukee, Wisconsin | Call now | Call now | A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no of",
+          "actions": [
+            {
+              "text": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top",
+              "aria": "Easy Flow Plumbing home",
+              "label": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Easy Flow Plumbing home file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top brand",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 106,
+                "left": 14,
+                "width": 272,
+                "height": 70,
+                "bottom": 176,
+                "right": 286
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(15, 27, 45)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Why this helps",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "aria": "",
+              "label": "Why this helps file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Questions",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "aria": "",
+              "label": "Questions file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Contact",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "aria": "",
+              "label": "Contact file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 mini-btn primary",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 102,
+                "left": 306,
+                "width": 110,
+                "height": 77,
+                "bottom": 179,
+                "right": 416
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgb(10, 19, 38)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 824,
+                "left": 36,
+                "width": 358,
+                "height": 56,
+                "bottom": 880,
+                "right": 394
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "See the public fact block",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "See the public fact block file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources btn btn-ghost",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 889,
+                "left": 36,
+                "width": 358,
+                "height": 56,
+                "bottom": 946,
+                "right": 394
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "color": "rgb(236, 247, 255)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 6362,
+                "left": 36,
+                "width": 358,
+                "height": 56,
+                "bottom": 6419,
+                "right": 394
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 8710,
+                "left": 37,
+                "width": 356,
+                "height": 56,
+                "bottom": 8767,
+                "right": 393
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 call",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources details",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": false
+            }
+          ],
+          "bodyBackground": "rgba(0, 0, 0, 0)",
+          "viewport": {
+            "width": 430,
+            "height": 844
+          },
+          "scrollWidth": 430,
+          "bodyScrollWidth": 430,
+          "overflowOffenders": [],
+          "stickyOverlaps": []
+        }
+      },
+      {
+        "viewport": "desktop",
+        "ok": true,
+        "screenshot": "/home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/qa/screenshots/desktop-quality-gate.png",
+        "data": {
+          "title": "Easy Flow Plumbing | Plumbing in Milwaukee, Wisconsin — Demo concept",
+          "url": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html",
+          "bodyText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Why this helps Public facts Questions Contact Call now A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website status No standalone business site was found in the public surfaces checked. Phone path +1 414-388-0292 Location cue Milwaukee, Wisconsin Claim boundary No forms, no analytics, no live booking, no official affiliation claim. Public business-listing sources were reviewed in the upstream brief; no direct URL is exposed in this demo snapshot. If the listing-only path becomes a dedicated page, the next step gets easier. This is the proof concept: show the business name, public location cues, and phone path in one place so the visitor can decide faster from mobile. Call Easy Flow Plumbing Search + hesitation reduction Questions a real owner-facing page should answer early. These answers stay inside the evidence boundary. They reduce confusion without pretending to know unsourced service details, pricing, licensing, warranties, or response times. Why build a concept page for Easy Flow Plumbing? Because public listings can scatter key details. A single page can show what Easy Flow Plumbing does, where the business appears to operate, and how to call from a phone without extra guesswork. What facts here come from public sources? This concept only uses public business-name, category, location, phone, and any visible hours or rating signal captured in the upstream brief for Milwaukee, Wisconsin. Does this concept claim official affiliation or live booking? No. It is an unofficial demo concept with no lead form, no booking widget, no analytics, and no claim of affiliation or promised outcomes. What is the clearest next action for a mobile visitor? Call Easy Flow Plumbing at +1 414-388-0292 if the visitor wants to use the public phone path shown in the listing evidence. What still needs owner-supplied proof later? Review text, service detail depth, licensing/insurance proof, response-time promises, gallery assets, and any exact service-area commitments for Easy Flow Plumbing would need owner confirmation before a real site could claim them. What about public hours or rating signals? Public listing showed open 24 hours. Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Primary action Keep the call path obvious. This concept ends where a local-service buyer usually wants to end: a visible public phone path, a location cue, and a clean boundary around what is public versus what still needs owner confirmation. Call Easy Flow Plumbing Demo concept only — not affiliated with the business, not the business's live site, and no promise of results. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Public rating signal 1.0",
+          "firstViewportText": "Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only — not affiliated with the business, not the business's live site, no live lead capture, and no promise of results. | Demo concept only | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Why this helps Public facts Questions Contact Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Why this helps Public facts Questions Contact Call now | P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | P | Easy Flow Plumbing Plumber · Milwaukee, Wisconsin | Easy Flow Plumbing | Plumber · Milwaukee, Wisconsin | Why this helps Public facts Questions Contact | Why this helps | Public facts | Questions | Contact | Call now | Call now | A call-first plumbing concept for a public-listing-only business path Easy Flow Plumbing — a clearer way to reach a plumber in Milwaukee, Wisconsin. This unofficial concept shows how Easy Flow Plumbing could move from scattered listing-only discovery to one mobile-first page that explains the business, shows public contact details, and keeps the next action obvious. Call Easy Flow Plumbing See the public fact block ● Built only from public facts captured upstream for Milwaukee, Wisconsin. ● No form, no booking widget, no analytics, and no remote scripts. ● Uses sourced category language only: Plumber. Mobile-first contact path shown Public-source concept marker Core promise Plumbing in Milwaukee, Wisconsin, shown with a faster call-first path. Clearer before the call +1 414-388-0292 Milwaukee, Wisconsin Public listing showed open 24 hours. Public phone +1 414-388-0292 Location cue Milwaukee, Wisconsin Hours signal Public listing showed open 24 hours. Service label used Plumber Public listing signal captured: 1.0. No review-text evidence was carried into this concept, so it is shown only as a limited public signal. Business Easy Flow Plumbing Category used Plumber Location cue Milwaukee, Wisconsin Primary CTA +1 414-388-0292 Decision-first UX A local service page works better when the customer does not have to guess. This concept is designed for the moment when someone needs plumbing help and wants to know: does this business look relevant, does the public phone path exist, and can I act from my phone without stitching details together from multiple listing surfaces? Start with the real mobile question The first screen answers who the business is, where it appears to operate, and which action to take next — without hiding the disclosure or forcing a long scroll. Customer emotion: clarity before action Keep public facts close to the CTA Phone, location, and any hours or address cues stay near the call button so the buyer sees evidence and action together. Trust near action Do not invent services or promises Thin-fact targets still need a premium presentation, but the page stays conservative: no fake guarantees, no emergency claims, and no owner-unapproved proof. Thin-public-facts safe mode Why a standalone page matters Not a prettier listing — a cleaner decision path. The point of this concept is to give a visitor one place to understand the business, read the public contact snapshot, and act fast from mobile without pretending the business already owns a live standalone site. The call CTA is repeated in the hero, the mid-page band, and the contact block. The public-source boundary stays visible so the page does not overclaim on behalf of the business. Visual depth, icons, and water-coded accents make the page feel crafted for plumbing instead of looking like a generic template. Public fact stack What this concept is allowed to say. These are the fact categories carried forward from the upstream research and design brief. Everything else remains a future owner-supplied layer, not a guessed sales claim. Website statu",
+          "actions": [
+            {
+              "text": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top",
+              "aria": "Easy Flow Plumbing home",
+              "label": "P Easy Flow Plumbing Plumber · Milwaukee, Wisconsin Easy Flow Plumbing home file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#top brand",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 59,
+                "left": 150,
+                "width": 273,
+                "height": 48,
+                "bottom": 107,
+                "right": 423
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(15, 27, 45)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Why this helps",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "aria": "",
+              "label": "Why this helps file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#clarity",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 71,
+                "left": 582,
+                "width": 125,
+                "height": 25,
+                "bottom": 96,
+                "right": 707
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 71,
+                "left": 729,
+                "width": 98,
+                "height": 25,
+                "bottom": 96,
+                "right": 827
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Questions",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "aria": "",
+              "label": "Questions file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#faq",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 71,
+                "left": 849,
+                "width": 85,
+                "height": 25,
+                "bottom": 96,
+                "right": 934
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Contact",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "aria": "",
+              "label": "Contact file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#contact",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 71,
+                "left": 956,
+                "width": 65,
+                "height": 25,
+                "bottom": 96,
+                "right": 1021
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "15px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(70, 88, 107)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 mini-btn primary",
+              "visible": true,
+              "inFirstViewport": true,
+              "rect": {
+                "top": 58,
+                "left": 1180,
+                "width": 110,
+                "height": 50,
+                "bottom": 108,
+                "right": 1290
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgb(10, 19, 38)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 1163,
+                "left": 192,
+                "width": 293,
+                "height": 58,
+                "bottom": 1222,
+                "right": 485
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "See the public fact block",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "See the public fact block file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources btn btn-ghost",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 1234,
+                "left": 192,
+                "width": 297,
+                "height": 58,
+                "bottom": 1292,
+                "right": 489
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.06)",
+              "color": "rgb(236, 247, 255)",
+              "isCustomerAction": false
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 3560,
+                "left": 967,
+                "width": 293,
+                "height": 58,
+                "bottom": 3619,
+                "right": 1260
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call Easy Flow Plumbing",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call Easy Flow Plumbing tel:+14143880292 btn btn-primary",
+              "visible": true,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 5188,
+                "left": 187,
+                "width": 293,
+                "height": 58,
+                "bottom": 5246,
+                "right": 480
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Call now",
+              "href": "tel:+14143880292",
+              "aria": "",
+              "label": "Call now tel:+14143880292 call",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(0, 0, 0, 0)",
+              "color": "rgb(45, 22, 0)",
+              "isCustomerAction": true
+            },
+            {
+              "text": "Public facts",
+              "href": "file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources",
+              "aria": "",
+              "label": "Public facts file:///home/or/argus/runs/wgs/2026-05-14-us-plumbers-wgs50/E5/easy-flow-plumbing-milwaukee-wisconsin/site/index.html#sources details",
+              "visible": false,
+              "inFirstViewport": false,
+              "rect": {
+                "top": 0,
+                "left": 0,
+                "width": 0,
+                "height": 0,
+                "bottom": 0,
+                "right": 0
+              },
+              "position": "static",
+              "zIndex": "auto",
+              "fontSize": "16px",
+              "backgroundColor": "rgba(255, 255, 255, 0.1)",
+              "color": "rgb(255, 255, 255)",
+              "isCustomerAction": false
+            }
+          ],
+          "bodyBackground": "rgba(0, 0, 0, 0)",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "scrollWidth": 1440,
+          "bodyScrollWidth": 1440,
+          "overflowOffenders": [],
+          "stickyOverlaps": []
+        }
+      }
+    ]
+  }
+}
